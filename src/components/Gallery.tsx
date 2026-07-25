@@ -6,12 +6,20 @@ import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 
 const galleryImages = [
-  { src: "/images/mahabodhi-1.jpg", alt: "Mahabodhi Temple with monks", tall: true },
+  { src: "/images/Co-Director-Roni-Porat.jpeg", alt: "Co-Director Roni Porat" },
   { src: "/images/Ganga-Aarti-Varanasi-1.webp", alt: "Varanashi Evening Aarti" },
-  { src: "/images/nalanda-ruines-scraps.jpg", alt: "Nalanda Ruins", tall: true },
+  { src: "/images/Co-Director-Roni-Porat-playing-Musical-Instruments.jpeg", alt: "Co-Director Roni Porat playing musical instruments", tall: true},
   { src: "/images/abhayagiri-dagoba-anuradhapura-major-city.webp", alt: "Pilgrims beneath the sacred tree"},
-  { src: "/images/Shanti-Stupa-Rajgir.jpg", alt: "Shanti Stupa in Rajgir", tall: true  },
+  { src: "/images/Co-Director-Roni-Porat.jpeg", alt: "Co-Director Roni Porat", tall: true  },
+  { src: "/images/Monastic-Chanting.jpg", alt: "Monastic-Chanting", tall: true },
+  { src: "/images/dhamek-stupa.jpg", alt: "Dhamek Stupa" },
+  { src: "/images/Co-Director-Roni-Porat-2.jpeg", alt: "Co-Director", tall: true },
+  { src: "/images/Touriests-with-director-Riyaz.jpeg", alt: "Tourists with Director Riyaz" },
+  { src: "/images/Touriest.jpeg", alt: "Touriest", tall: true },
   { src: "/images/dhamek-stupa.jpg", alt: "Dhamek Stupa", tall: true },
+  { src: "/images/Co-Director-Roni-Porat-concert.jpeg", alt: "Co-Director Roni Porat at concert", tall: true },
+  { src: "/images/Touriests-with-director.jpeg", alt: "Touriests-with-director", tall: true },
+  { src: "/images/sunset-holi-folk-music.jpg", alt: "Sunset Holi Folk Music" }
 ];
 
 export default function Gallery() {

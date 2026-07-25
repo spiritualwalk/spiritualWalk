@@ -14,7 +14,7 @@ const links = [
   { label: "Destinations", href: "/destinations" },
   { label: "Wellness", href: "/#wellness" },
   { label: "Gallery", href: "/gallery" },
-  { label: "Director", href: "/director" },
+  { label: "Teams", href: "/director" },
   { label: "Testimonials", href: "/#testimonials" },
   { label: "FAQ", href: "/faq" },
   { label: "Contact", href: "/contact" },
