@@ -76,7 +76,18 @@ function ImageCarousel({ images }: { images: string[] }) {
 
 export default function DestinationsTimeline() {
   const containerRef = useRef<HTMLDivElement>(null);
-  const [expanded, setExpanded] = useState<number | null>(0);
+  // All timeline items are expanded by default
+const [expanded, setExpanded] = useState<number[]>(
+  () => destinations.map((_, index) => index)
+);
+
+const toggleExpanded = (index: number) => {
+  setExpanded((prev) =>
+    prev.includes(index)
+      ? prev.filter((i) => i !== index)
+      : [...prev, index]
+  );
+};
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
@@ -106,7 +117,7 @@ export default function DestinationsTimeline() {
           />
 
           {destinations.map((dest, i) => {
-            const isOpen = expanded === i;
+            const isOpen = expanded.includes(i);
             const alignRight = i % 2 === 0;
             return (
               <div key={dest.name} className="relative mb-4 md:mb-8">
@@ -124,7 +135,7 @@ export default function DestinationsTimeline() {
                   className={`md:w-[46%] ml-10 md:ml-0 ${alignRight ? "md:mr-auto md:pr-0" : "md:ml-auto md:pl-0"}`}
                 >
                   <button
-                    onClick={() => setExpanded(isOpen ? null : i)}
+                    onClick={() => toggleExpanded(i)}
                     className="w-full text-left bg-beige/40 hover:bg-beige/70 rounded-sm p-6 transition-colors duration-400 border border-gold/10"
                   >
                     <div className="flex items-center justify-between">
